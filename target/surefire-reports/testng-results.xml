@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-06T17:52:43 IST" name="Amazon Selenium Grid Suite" finished-at="2026-07-06T17:53:13 IST" duration-ms="29518">
+    <groups>
+    </groups>
+    <test started-at="2026-07-06T17:52:43 IST" name="Chrome Test" finished-at="2026-07-06T17:53:10 IST" duration-ms="26834">
+      <class name="com.devops.automation.tests.AmazonSearchTest">
+        <test-method signature="searchProductOnAmazon(java.lang.String)[pri:0, instance:com.devops.automation.tests.AmazonSearchTest@7c729a55]" started-at="2026-07-06T17:52:43 IST" name="searchProductOnAmazon" finished-at="2026-07-06T17:53:10 IST" duration-ms="26403" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProductOnAmazon -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.devops.automation.tests.AmazonSearchTest@7c729a55]" started-at="2026-07-06T17:53:10 IST" name="tearDown" finished-at="2026-07-06T17:53:10 IST" duration-ms="365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.devops.automation.tests.AmazonSearchTest -->
+    </test> <!-- Chrome Test -->
+    <test started-at="2026-07-06T17:52:43 IST" name="Firefox Test" finished-at="2026-07-06T17:53:11 IST" duration-ms="27526">
+      <class name="com.devops.automation.tests.AmazonSearchTest">
+        <test-method signature="searchProductOnAmazon(java.lang.String)[pri:0, instance:com.devops.automation.tests.AmazonSearchTest@34a3d150]" started-at="2026-07-06T17:52:43 IST" name="searchProductOnAmazon" finished-at="2026-07-06T17:53:08 IST" duration-ms="24716" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProductOnAmazon -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.devops.automation.tests.AmazonSearchTest@34a3d150]" started-at="2026-07-06T17:53:08 IST" name="tearDown" finished-at="2026-07-06T17:53:11 IST" duration-ms="2746" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.devops.automation.tests.AmazonSearchTest -->
+    </test> <!-- Firefox Test -->
+    <test started-at="2026-07-06T17:52:43 IST" name="Edge Test" finished-at="2026-07-06T17:53:13 IST" duration-ms="29518">
+      <class name="com.devops.automation.tests.AmazonSearchTest">
+        <test-method signature="searchProductOnAmazon(java.lang.String)[pri:0, instance:com.devops.automation.tests.AmazonSearchTest@5c6648b0]" started-at="2026-07-06T17:52:43 IST" name="searchProductOnAmazon" finished-at="2026-07-06T17:53:12 IST" duration-ms="28244" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProductOnAmazon -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.devops.automation.tests.AmazonSearchTest@5c6648b0]" started-at="2026-07-06T17:53:12 IST" name="tearDown" finished-at="2026-07-06T17:53:13 IST" duration-ms="1216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.devops.automation.tests.AmazonSearchTest -->
+    </test> <!-- Edge Test -->
+  </suite> <!-- Amazon Selenium Grid Suite -->
+</testng-results>
